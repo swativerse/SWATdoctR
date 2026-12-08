@@ -10,8 +10,8 @@ Authors@R: c(
 Maintainer: Svajunas Plunge <svajunas_plunge@sggw.edu.pl>
 Description: A collection of functions for verification and evaluation of SWAT+ model setups. 
 License: MIT + file LICENSE
-URL: https://biopsichas.github.io/SWATdoctR, https://github.com/biopsichas/SWATdoctR
-BugReports: https://github.com/biopsichas/SWATdoctR/issues
+URL: https://swativerse.github.io/SWATdoctR, https://github.com/swativerse/SWATdoctR
+BugReports: https://github.com/swativerse/SWATdoctR/issues
 Depends:
     R (>= 4.2.0)
 Imports:
